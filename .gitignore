@@ -1,0 +1,13 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pth
+*.index
+*.onnx
+01-rvc-webui/weights/*
+01-rvc-webui/assets/*
+01-rvc-webui/logs/*
+!01-rvc-webui/assets/.gitkeep
+03-audio-routing/*.zip
+03-audio-routing/*.exe
+.DS_Store
